@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[33382,["/propozice-braca-next/_next/static/chunks/165uqouxnk.po.js"],"ViewportBoundary"]
+3:I[33382,["/propozice-braca-next/_next/static/chunks/165uqouxnk.po.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"BRAČA BUSINESS s.r.o. — Účetnictví, daně, mzdy a poradenství | Nivnice"}],["$","meta","1",{"name":"description","content":"BRAČA BUSINESS s.r.o. (IČO 10696580, Nivnice) — účetnictví, daňová evidence, daně, mzdy a odborné poradenství. Neúčtujeme cenu podle počtu řádků v deníku. Práce na nejvyšší úrovni za nejlepší cenu. Jednatelka Barbora Vrágová."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"AcL43kpeLPaxb5gqH9AwZ"}
